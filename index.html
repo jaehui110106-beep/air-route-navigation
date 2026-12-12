@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIR ROUTE - 안전 내비게이션</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🌿 AIR ROUTE</h1>
+      <p>더 깨끗하고 안전한 길을 찾아서</p>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h2>📍 현재 위치</h2>
+        <p id="location">위치를 확인해 주세요.</p>
+        <button id="gpsBtn">내 위치 확인</button>
+      </section>
+
+      <section class="panel">
+        <h2>🧭 목적지 검색</h2>
+        <input id="destination" placeholder="목적지를 입력하세요">
+        <div class="transport">
+          <button id="walkBtn">🚶 도보</button>
+          <button id="carBtn">🚗 자동차</button>
+        </div>
+        <button id="searchBtn">길 찾기</button>
+      </section>
+
+      <section class="panel">
+        <h2>🗺️ 경로 지도</h2>
+        <div id="map"></div>
+      </section>
+
+      <section class="panel">
+        <h2>🛣️ 추천 경로 비교</h2>
+        <div id="routeList">목적지를 검색해 주세요.</div>
+      </section>
+
+      <section class="panel">
+        <h2>🌫️ 미세먼지 정보</h2>
+        <p id="dustInfo">측정 대기 중</p>
+      </section>
+
+      <section class="panel">
+        <h2>🌦️ 현재 날씨</h2>
+        <p id="weatherInfo">위치를 확인하면 날씨를 조회합니다.</p>
+      </section>
+
+      <section class="panel">
+        <h2>🚨 재난 및 안전 정보</h2>
+        <p id="disasterInfo">공식 재난 정보를 확인하세요.</p>
+        <a href="https://www.safetydata.go.kr/" target="_blank" rel="noopener">재난안전데이터 공유플랫폼</a>
+        <br>
+        <a href="https://www.weather.go.kr/" target="_blank" rel="noopener">기상청 날씨누리</a>
+      </section>
+
+      <section class="panel">
+        <h2>🔊 음성 안내</h2>
+        <button id="voiceBtn">음성 안내 켜기</button>
+        <button id="stopVoiceBtn">음성 안내 끄기</button>
+        <p id="guidance">길 찾기를 시작해 주세요.</p>
+      </section>
+    </main>
+
+    <footer> AIR ROUTE © 2026 </footer>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
